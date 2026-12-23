@@ -1,0 +1,26 @@
+# VeriSight AI - 图像伪造检测平台 (v1) 依赖清单
+# 说明：如已有 PyTorch + CUDA 环境，请保留现有 GPU 版 torch，避免被 CPU 版覆盖
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+aiofiles>=24.1.0
+pydantic>=2.7.0
+
+# 深度学习与开源检测模型（建议先安装对应 CUDA 版本的 torch）
+torch>=2.1.0
+transformers>=4.44.0
+huggingface_hub>=0.24.0
+safetensors>=0.4.3
+
+# 图像处理、频域取证、ELA/噪声残差
+numpy>=1.26.0
+pillow>=10.3.0
+scipy>=1.12.0
+opencv-python>=4.9.0
+PyWavelets>=1.6.0
+
+# 隐形水印解码 & C2PA 内容凭证校验
+invisible-watermark>=0.2.0
+c2pa-python>=0.6.0
+requests>=2.31.0

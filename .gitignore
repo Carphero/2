@@ -1,0 +1,33 @@
+# Python & 虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# 运行时数据（上传图像、缩略图、热力图产物、SQLite 数据库与测试样本）
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# 大体积模型权重缓存（保留 4KB 的 UnivFD fc_weights.pth，其余大权重本地拉取）
+weights/*
+!weights/univfd/
+weights/univfd/*
+!weights/univfd/fc_weights.pth
+*.safetensors
+*.bin
+*.ckpt
+*.onnx
+
+# 环境与 IDE 配置
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
